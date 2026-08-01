@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551693298090",
+    "project_id": "surakshaai-d9fbc",
+    "storage_bucket": "surakshaai-d9fbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551693298090:android:c49fec6e9e3723cf7423d3",
+        "android_client_info": {
+          "package_name": "com.example.suraksha_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCa5LauSPaITdeFYaQfGQHRmwLmoi3wv2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
